@@ -1,0 +1,11 @@
+torch
+torchvision
+anomalib
+opencv-python
+scikit-learn
+pandas
+matplotlib
+pywavelets
+pyaupro
+timm
+tqdm
